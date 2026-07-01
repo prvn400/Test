@@ -19,3 +19,14 @@ p {
     color: #555;
     font-size: 14px;
 }
+
+#submitButton {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+#submitButton:hover {
+    background-color: #0056b3;
+}   
